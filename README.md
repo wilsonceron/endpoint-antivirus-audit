@@ -12,6 +12,8 @@ Originally written in 2025 for internal infrastructure; this public
 version is cleaned and genericized. No credential, address or group
 name is embedded: configuration comes from the environment.
 
+![Architecture](docs/assets/architecture.png)
+
 ## What it does
 
 - Pings each host and estimates the OS from the TTL
